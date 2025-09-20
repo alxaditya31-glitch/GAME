@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forever Hug – AI Memory Booking</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+      color: #333;
+    }
+
+    /* Header / Hero Section */
+    header {
+      background: url('https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e') center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 100px 20px;
+      position: relative;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.5);
+    }
+    header h1, header p, header a {
+      position: relative;
+      z-index: 1;
+    }
+    header h1 {
+      font-size: 42px;
+      margin: 0 0 10px;
+    }
+    header p {
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+    .cta-btn {
+      padding: 14px 28px;
+      background: #ff3366;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      border-radius: 8px;
+    }
+    .cta-btn:hover {
+      background: #e52e5d;
+    }
+
+    /* Section */
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 28px;
+    }
+
+    /* How it Works */
+    .steps {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      text-align: center;
+    }
+    .step {
+      width: 280px;
+      margin: 15px;
+      padding: 20px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .step h3 {
+      margin: 10px 0;
+    }
+
+    /* Gallery */
+    .gallery {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+    }
+    .gallery img {
+      width: 300px;
+      height: 200px;
+      object-fit: cover;
+      margin: 10px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    /* Form */
+    form {
+      max-width: 500px;
+      margin: 30px auto;
+      background: #fff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #ff3366;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #e52e5d;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #111;
+      color: #fff;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header>
+    <h1>Forever Hug 💖</h1>
+    <p>Because some hugs are forever – AI-Powered Emotional Gifts</p>
+    <a href="#booking" class="cta-btn">Book Your Memory</a>
+  </header>
+
+  <!-- How It Works -->
+  <section>
+    <h2>✨ How It Works</h2>
+    <div class="steps">
+      <div class="step">
+        <h3>1. Share Photo</h3>
+        <p>Upload photo of your loved one along with your details.</p>
+      </div>
+      <div class="step">
+        <h3>2. AI Magic</h3>
+        <p>We create a realistic hug memory using advanced AI.</p>
+      </div>
+      <div class="step">
+        <h3>3. Receive Forever Hug</h3>
+        <p>Get your digital photo, frame or video delivered to you.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section>
+    <h2>🌸 Sample Memories</h2>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c" alt="Sample Frame">
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba" alt="Sample Memory">
+      <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e" alt="Sample Hug">
+    </div>
+  </section>
+
+  <!-- Booking Form -->
+ <!-- Booking Section -->
+<section id="booking">
+  <h2>📩 Book Your Forever Hug</h2>
+  <p style="text-align:center; max-width:600px; margin:0 auto 20px;">
+    Please fill the secure Google Form to share your details and upload your photo.  
+    Our team will contact you within 24 hours.
+  </p>
+
+  <div style="text-align:center; margin-top:20px;">
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLScjGOO7DekDCBs-Li3kWopRtJ0mxcvwslxf6EEEhmPxdb6G4w/viewform?usp=dialog" 
+       target="_blank" 
+       style="display:inline-block; padding:14px 28px; background:#ff3366; color:#fff; border-radius:8px; text-decoration:none; font-weight:600;">
+       Open Booking Form
+    </a>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+  <footer>
+    <p>📩 ag3576781@gmail.com | 📱 WhatsApp: +91-8707661640</p>
+    <p>© 2025 Forever Hug – All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
